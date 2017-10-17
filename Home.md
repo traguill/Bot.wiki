@@ -15,5 +15,9 @@ Handles the area creation
 
 **-r < area-name >**: Removes the area < area-name >
 
-**-e**: Edits an area. Use `area -e rename <area_to_rename> <new_name>` to rename an area. Use `area -e space` to redefine the space of the area
+**-e**: Edits an area.
+
+Use `area -e rename <area_to_rename> <new_name>` to rename an area.    
+
+Use `area -e space <area_to_edit>` to redefine the space of the area
 
