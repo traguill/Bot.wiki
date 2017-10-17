@@ -15,3 +15,5 @@ Handles the area creation
 
 **-r < area-name >**: Removes the area < area-name >
 
+**-e**: Edits an area. Use `area -e rename new_name` to rename an area. Use `area -e space` to redefine the space of the area
+
