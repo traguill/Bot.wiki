@@ -1,15 +1,17 @@
 ## Commands
 
-* exit
-* area
+* [exit](#exit)
+* [area](#area)
 
-### exit
+### <a name="exit"></a>exit
 Quits the application.
 
-### area
+### <a name="area"></a>area
 Handles the area creation
 
 **-c**: Creates a new area
 
 **-l**: List all areas created
+
+**-r < area-name >**: Removes the area < area-name >
 
