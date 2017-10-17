@@ -21,3 +21,5 @@ Use `area -e rename <area_to_rename> <new_name>` to rename an area.
 
 Use `area -e space <area_to_edit>` to redefine the space of the area
 
+**-s <area_name>**: Makes `area_name`visible.
+
