@@ -2,6 +2,7 @@
 
 * [exit](#exit)
 * [area](#area)
+* [move](#move)
 
 ### <a name="exit"></a>exit
 Quits the application.
@@ -22,4 +23,8 @@ Use `area -e rename <area_to_rename> <new_name>` to rename an area.
 Use `area -e space <area_to_edit>` to redefine the space of the area
 
 **-s <area_name>**: Makes `area_name`visible.
+
+### <a name="move"></a>move
+
+**`move <area> <delay(optional)>`**: moves the mouse to a random point inside the area. If delay is specified, the action will begin after the 'delay' seconds.
 
