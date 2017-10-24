@@ -33,6 +33,6 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 
 **-s <bb_name>:** Shows all variables in the bb selected. 
 
-**`-i <type> <value>`:** Inserts a new variable in the bb.
+**`-i <type> <name> <value>`:** Inserts a new variable in the bb.
 
 *Allowed types: bool, int, float, string, vector, Area*
