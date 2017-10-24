@@ -3,6 +3,7 @@
 * [exit](#exit)
 * [area](#area)
 * [move](#move)
+* [bb](#bb)
 
 ### <a name="exit"></a>exit
 Quits the application.
@@ -27,4 +28,8 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 ### <a name="move"></a>move
 
 **`move <area> <delay(optional)>`**: moves the mouse to a random point inside the area. If delay is specified, the action will begin after the 'delay' seconds.
+
+### <a name="bb"></a>bb [BlackBoard]
+
+**-s <bb_name>:** Shows all variables in the bb selected. 
 
