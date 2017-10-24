@@ -35,4 +35,4 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 
 **`-i <type> <name> <value>`:** Inserts a new variable in the bb.
 
-*Allowed types: bool, int, float, string, vector, Area*
+*Allowed types: bool, int, float, string, vector, area
