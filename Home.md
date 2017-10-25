@@ -3,7 +3,8 @@
 * [exit](#exit)
 * [area](#area)
 * [move](#move)
-* [bb](#bb)
+* [bb](#bb) BlackBoard
+* [bt](#bt)
 
 ### <a name="exit"></a>exit
 Quits the application.
@@ -36,3 +37,5 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 **`-i <type> <name> <value>`:** Inserts a new variable in the bb.
 
 *Allowed types: bool, int, float, string, vector, area
+
+### <a name="bt"></a>bt [BehaviourTree]
