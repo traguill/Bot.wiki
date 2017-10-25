@@ -3,7 +3,7 @@
 * [exit](#exit)
 * [area](#area)
 * [move](#move)
-* [bb](#bb) BlackBoard
+* [bb "BlackBoard"](#bb)
 * [bt](#bt)
 
 ### <a name="exit"></a>exit
