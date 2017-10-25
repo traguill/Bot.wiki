@@ -4,7 +4,7 @@
 * [area](#area)
 * [move](#move)
 * [bb "BlackBoard"](#bb)
-* [bt](#bt)
+* [bt "BehaviorTree"](#bt)
 
 ### <a name="exit"></a>exit
 Quits the application.
@@ -38,4 +38,33 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 
 *Allowed types: bool, int, float, string, vector, area
 
-### <a name="bt"></a>bt [BehaviourTree]
+### <a name="bt"></a>bt [BehaviorTree]
+
+**`-n <name>`**: Creates a new BehaviourTree
+
+**`-e <name> enable`**: Enables editing mode for the chosen BT
+
+**`-e quit`**: Disables editing mode (if was enabled). Does not save the changes
+
+**`-e save`**: Saves the changes of the current BT
+
+**`-e savequit`**: Saves the changes and disables edit mode
+
+### BehaviorTree editing mode
+
+*This commands only work if editing mode was enabled for a specific BehaviorTree*
+
+**`bt root`**: Sets the current node to the root node
+
+**`bt <id>`**: Sets the current node to the node with the given id
+
+**`bt -l`**: Lists all the children of the current node
+
+**`bt -i <type>`**: Inserts a node of the given type as a child of the current node. If the type needs any parameters the application will ask for them before inserting the node. 
+
+**`bt -r <id(optional)>`**: Removes the current node and all of its children. If 'id' is specified the node with the given id will be removed and all of its children
+
+**`bt vars`**: Shows the variables and its value of the current node
+
+**`bt vars <var_name>`**: Allows to change the value of the given variable
+
