@@ -50,6 +50,8 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 
 **`-e savequit`**: Saves the changes and disables edit mode
 
+**`-s`**: Shows the BehaviorTrees available
+
 ### BehaviorTree editing mode
 
 *This commands only work if editing mode was enabled for a specific BehaviorTree*
