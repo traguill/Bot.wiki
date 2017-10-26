@@ -64,6 +64,8 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 
 **`bt -i <type> <sub-type>`**: Inserts a node of the given type as a child of the current node. If the type needs any parameters the application will ask for them before inserting the node. 
 
+*See [TreeNodes](https://github.com/traguill/Bot/wiki/Tree-Nodes) for more info.*
+
 **`bt -r <id(optional)>`**: Removes the current node and all of its children. If 'id' is specified the node with the given id will be removed and all of its children
 
 **`bt vars`**: Shows the variables and its value of the current node
