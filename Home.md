@@ -62,7 +62,7 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 
 **`bt -l`**: Lists all the children of the current node
 
-**`bt -i <type>`**: Inserts a node of the given type as a child of the current node. If the type needs any parameters the application will ask for them before inserting the node. 
+**`bt -i <type> <sub-type>`**: Inserts a node of the given type as a child of the current node. If the type needs any parameters the application will ask for them before inserting the node. 
 
 **`bt -r <id(optional)>`**: Removes the current node and all of its children. If 'id' is specified the node with the given id will be removed and all of its children
 
