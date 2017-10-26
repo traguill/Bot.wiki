@@ -32,7 +32,7 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 
 ### <a name="bb"></a>bb [BlackBoard]
 
-**-s <bb_name>:** Shows all variables in the bb selected. 
+**`-s`:** Shows all variables in the BlackBoard of the current BehaviorTree.
 
 **`-i <type> <name> <value>`:** Inserts a new variable in the bb.
 
@@ -42,7 +42,7 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 
 **`-n <name>`**: Creates a new BehaviourTree
 
-**`-e <name> enable`**: Enables editing mode for the chosen BT
+**`-e <name>`**: Enables editing mode for the chosen BT
 
 **`-e quit`**: Disables editing mode (if was enabled). Does not save the changes
 
