@@ -44,11 +44,7 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 
 **`-e <name>`**: Enables editing mode for the chosen BT
 
-**`-e quit`**: Disables editing mode (if was enabled). Does not save the changes
-
-**`-e save`**: Saves the changes of the current BT
-
-**`-e savequit`**: Saves the changes and disables edit mode
+**`-e quit`**: Disables editing mode (if was enabled). Automatically saves the changes.
 
 **`-s`**: Shows the BehaviorTrees available
 
