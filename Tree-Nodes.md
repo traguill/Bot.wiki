@@ -1,6 +1,6 @@
 There are four type of tree nodes:
 
-* Actions
+* [Actions](https://github.com/traguill/Bot/wiki/Actions)
 
 * Conditions
 
