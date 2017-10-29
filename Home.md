@@ -2,7 +2,7 @@
 
 * [exit](#exit)
 * [area](#area)
-* [move](#move)
+* [move](#move) [deprecated]
 * [bb "BlackBoard"](#bb)
 * [bt "BehaviorTree"](#bt)
 
