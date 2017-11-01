@@ -8,3 +8,7 @@ There are the following action sub-types:
  * **click**: Clicks with the left mouse button.
 
 *Parameters: [delay(f)]. Insertion: `bt -i action click`*
+
+ * **write**: Writes text. 
+
+*Parameters: [text(s)]. Insertion: `bt -i action write`*
