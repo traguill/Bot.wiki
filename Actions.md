@@ -3,8 +3,8 @@ There are the following action sub-types:
 
  * **move**: Moves the mouse to the area specified.
 
-*Parameters: [area][float(delay)]. Insertion: `bt -i action move`*
+*Parameters: [area] [delay(f)]. Insertion: `bt -i action move`*
 
  * **click**: Clicks with the left mouse button.
 
-*Parameters: [float(delay)]. Insertion: `bt -i action click`*
+*Parameters: [delay(f)]. Insertion: `bt -i action click`*
