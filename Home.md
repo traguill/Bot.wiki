@@ -64,7 +64,7 @@ Use `area -e space <area_to_edit>` to redefine the space of the area
 
 **`bt -r <id(optional)>`**: Removes the current node and all of its children. If 'id' is specified the node with the given id will be removed and all of its children
 
-**`bt -v`**: Shows the variables and its value of the current node
+[TODO]**`bt -v`**: Shows the variables and its value of the current node
 
-**`bt -v <var_name>`**: Allows to change the value of the given variable
+[TODO]**`bt -v <var_name>`**: Allows to change the value of the given variable
 
