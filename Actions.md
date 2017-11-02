@@ -12,3 +12,9 @@ There are the following action sub-types:
  * **write**: Writes text. 
 
 *Parameters: [text(s)]. Insertion: `bt -i action write`*
+
+ * **key**: Presses a key.
+
+*Parameters: [key(s)]. Insertion: `bt -i action key`*
+
+*Keys: enter*
