@@ -6,4 +6,4 @@ There are four type of tree nodes:
 
 * [Decorators](https://github.com/traguill/Bot/wiki/Decorators)
 
-* Decorators Special
+* [Decorators Special](https://github.com/traguill/Bot/wiki/Decorators-Special)
