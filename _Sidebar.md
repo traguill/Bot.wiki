@@ -3,4 +3,4 @@
     * [Actions](https://github.com/traguill/Bot/wiki/Actions)
     * Conditions
     * [Decorators](https://github.com/traguill/Bot/wiki/Decorators)
-    * Decorators Special
+    * [Decorators Special](https://github.com/traguill/Bot/wiki/Decorators-Special)
